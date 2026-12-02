@@ -24362,34 +24362,52 @@
       "earningsYield": 3.431031510622219,
       "erp": -1.491968348233982,
       "source": "yahoo"
+    },
+    {
+      "date": "2026-12-01",
+      "price": 7404.2001953125,
+      "earnings": 252,
+      "gs10": 5.053999900817871,
+      "earningsYield": 3.40347361433498,
+      "erp": -1.650526286482891,
+      "source": "yahoo"
+    },
+    {
+      "date": "2026-12-02",
+      "price": 7420.5,
+      "earnings": 252,
+      "gs10": 5.075999736785889,
+      "earningsYield": 3.395997574287447,
+      "erp": -1.6800021624984418,
+      "source": "yahoo"
     }
   ],
   "latest": {
-    "date": "2026-11-30",
-    "price": 7344.73,
+    "date": "2026-12-02",
+    "price": 7420.5,
     "earnings": 252,
-    "gs10": 4.92,
-    "earningsYield": 3.43,
-    "erp": -1.49,
+    "gs10": 5.08,
+    "earningsYield": 3.4,
+    "erp": -1.68,
     "source": "yahoo"
   },
   "stats": {
-    "totalPoints": 2707,
+    "totalPoints": 2709,
     "dateRange": {
       "from": "1871-01-01",
-      "to": "2026-11-30"
+      "to": "2026-12-02"
     },
     "erp": {
       "mean": 1.75,
       "median": 1.05,
       "p25": -0.49,
       "p75": 3.47,
-      "current": -1.49
+      "current": -1.68
     },
     "shillerLastDate": "2023-06-01"
   },
   "meta": {
-    "lastUpdated": "2026-12-01T14:28:58.113Z",
+    "lastUpdated": "2026-12-02T20:16:36.058Z",
     "sources": [
       "Robert Shiller (Yale)",
       "Yahoo Finance"
