@@ -24385,9 +24385,9 @@
       "date": "2026-12-03",
       "price": 7405.97998046875,
       "earnings": 252,
-      "gs10": 5.075999736785889,
+      "gs10": 5.076000213623047,
       "earningsYield": 3.4026557007253757,
-      "erp": -1.673344036060513,
+      "erp": -1.6733445128976712,
       "source": "yahoo"
     }
   ],
@@ -24416,7 +24416,7 @@
     "shillerLastDate": "2023-06-01"
   },
   "meta": {
-    "lastUpdated": "2026-12-03T23:55:27.236Z",
+    "lastUpdated": "2026-12-04T13:05:49.146Z",
     "sources": [
       "Robert Shiller (Yale)",
       "Yahoo Finance"
