@@ -24506,34 +24506,43 @@
       "earningsYield": 3.4435309590244665,
       "erp": -1.5674691973781214,
       "source": "yahoo"
+    },
+    {
+      "date": "2026-12-23",
+      "price": 7378.43994140625,
+      "earnings": 252,
+      "gs10": 5.0279998779296875,
+      "earningsYield": 3.415356118653607,
+      "erp": -1.6126437592760805,
+      "source": "yahoo"
     }
   ],
   "latest": {
-    "date": "2026-12-22",
-    "price": 7318.07,
+    "date": "2026-12-23",
+    "price": 7378.44,
     "earnings": 252,
-    "gs10": 5.01,
-    "earningsYield": 3.44,
-    "erp": -1.57,
+    "gs10": 5.03,
+    "earningsYield": 3.42,
+    "erp": -1.61,
     "source": "yahoo"
   },
   "stats": {
-    "totalPoints": 2723,
+    "totalPoints": 2724,
     "dateRange": {
       "from": "1871-01-01",
-      "to": "2026-12-22"
+      "to": "2026-12-23"
     },
     "erp": {
       "mean": 1.73,
-      "median": 1.01,
+      "median": 1,
       "p25": -0.5,
       "p75": 3.45,
-      "current": -1.57
+      "current": -1.61
     },
     "shillerLastDate": "2023-06-01"
   },
   "meta": {
-    "lastUpdated": "2026-12-23T04:54:33.340Z",
+    "lastUpdated": "2026-12-24T04:59:28.852Z",
     "sources": [
       "Robert Shiller (Yale)",
       "Yahoo Finance"
